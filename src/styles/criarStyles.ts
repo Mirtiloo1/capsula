@@ -1,0 +1,140 @@
+import { colors } from '@/assets/colors/colors'
+import { StyleSheet } from 'react-native'
+
+export const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: '#111827',
+    },
+    overlay: {
+        flex: 1,
+        backgroundColor: 'rgba(0,0,0,0.3)',
+        justifyContent: 'space-between',
+    },
+    backButton: {
+        marginTop: 50,
+        marginLeft: 20,
+        width: 40,
+        height: 40,
+        borderRadius: 20,
+        backgroundColor: 'rgba(0,0,0,0.5)',
+        justifyContent: 'center',
+        alignItems: 'center',
+    },
+    bottomSheetContainer: {
+        width: '100%',
+    },
+    bottomSheet: {
+        borderTopLeftRadius: 30,
+        borderTopRightRadius: 30,
+        padding: 24,
+        paddingBottom: 40,
+        overflow: 'hidden',
+    },
+    dragHandle: {
+        width: 40,
+        height: 4,
+        backgroundColor: '#D1D5DB',
+        borderRadius: 2,
+        alignSelf: 'center',
+        marginBottom: 20,
+    },
+    title: {
+        fontSize: 24,
+        fontFamily: 'Inter-Bold',
+        color: '#111827',
+        marginBottom: 20,
+    },
+    input: {
+        backgroundColor: 'rgba(255, 255, 255, 0.6)',
+        borderRadius: 12,
+        padding: 16,
+        fontSize: 16,
+        fontFamily: 'Inter-Regular',
+        color: '#111827',
+        marginBottom: 12,
+    },
+    textArea: {
+        height: 80,
+        textAlignVertical: 'top',
+    },
+    label: {
+        fontSize: 14,
+        fontFamily: 'Inter-SemiBold',
+        color: '#4B5563',
+        marginBottom: 8,
+        marginTop: 4,
+    },
+    tempoContainer: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        marginBottom: 16,
+    },
+    tempoBtn: {
+        flex: 1,
+        paddingVertical: 12,
+        backgroundColor: 'rgba(255, 255, 255, 0.5)',
+        borderRadius: 8,
+        marginHorizontal: 4,
+        alignItems: 'center',
+        borderWidth: 1,
+        borderColor: 'transparent',
+    },
+    tempoBtnAtivo: {
+        backgroundColor: colors.primary,
+        borderColor: colors.primary,
+    },
+    tempoTxt: {
+        fontFamily: 'Inter-SemiBold',
+        color: '#4B5563',
+    },
+    tempoTxtAtivo: {
+        color: '#FFF',
+    },
+    locationBox: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: 'rgba(255, 255, 255, 0.6)',
+        padding: 16,
+        borderRadius: 12,
+        marginBottom: 20,
+    },
+    locationText: {
+        flex: 1,
+        marginLeft: 10,
+        fontFamily: 'Inter-Regular',
+        color: '#111827',
+    },
+    actionButtons: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        marginBottom: 20,
+        gap: 12,
+    },
+    btnMedia: {
+        flex: 1,
+        flexDirection: 'row',
+        backgroundColor: '#374151',
+        padding: 14,
+        borderRadius: 12,
+        justifyContent: 'center',
+        alignItems: 'center',
+        gap: 8,
+    },
+    btnMediaTxt: {
+        color: '#FFF',
+        fontFamily: 'Inter-SemiBold',
+        fontSize: 16,
+    },
+    btnSubmit: {
+        backgroundColor: colors.primary,
+        padding: 18,
+        borderRadius: 50,
+        alignItems: 'center',
+    },
+    btnSubmitTxt: {
+        color: '#FFF',
+        fontFamily: 'Inter-Bold',
+        fontSize: 18,
+    },
+});

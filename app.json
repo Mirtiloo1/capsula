@@ -30,7 +30,25 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O app precisa da câmera para capturar a foto da sua cápsula do tempo."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Precisamos da sua localização para trancar e destrancar as cápsulas no mapa."
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "O app precisa criar um lembrete no seu calendário para o dia de abrir a cápsula."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
